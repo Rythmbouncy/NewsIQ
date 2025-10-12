@@ -123,13 +123,6 @@ The application provides all functionality on one page for convenience:
 - **Requests**: HTTP library for web requests
 - **Ollama**: Local LLM inference (external service)
 
-### Performance Notes
-- Models are cached after first load for faster subsequent use
-- Article extraction may take 5-10 seconds depending on URL
-- Summary generation typically takes 10-30 seconds
-- RAG answers take 5-15 seconds depending on question complexity
-- First run will download models (~1-2GB total)
-- Ollama model (mistral:7b-instruct-q4_K_M) requires ~4GB RAM
 
 ## 🔧 Configuration
 
@@ -152,16 +145,6 @@ The summarization models use the following parameters:
 - Repetition penalty: 1.2
 - Length penalty: 1.0
 
-## 🚧 Future Development
-
-### Planned Enhancements
-- **Conversation History**: Save and manage previous Q&A sessions
-- **Source Citations**: Show which parts of the article were used for answers
-- **Batch Processing**: Process multiple articles at once
-- **Export Features**: Save summaries and Q&A to PDF/Word
-- **Custom Models**: Interface for fine-tuning and using custom models
-- **API Endpoints**: REST API for programmatic access
-- **Advanced RAG**: Support for multiple document types and formats
 
 ## 🐛 Troubleshooting
 
@@ -189,13 +172,6 @@ The summarization models use the following parameters:
 - Consider using a smaller model if memory is limited
 - Restart the application if memory usage is high
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit issues, feature requests, or pull requests.
 
 ## 📞 Support
 
